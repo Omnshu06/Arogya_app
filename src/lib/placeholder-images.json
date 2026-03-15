@@ -1,0 +1,76 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-home",
+      "description": "A welcoming image of a doctor and patient in a bright, modern clinic.",
+      "imageUrl": "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkb2N0b3IlMjBwYXRpZW50fGVufDB8fHx8MTc1ODY4Nzg5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "doctor patient"
+    },
+    {
+      "id": "symptom-checker-bg",
+      "description": "An abstract background image for the symptom checker page.",
+      "imageUrl": "https://images.unsplash.com/photo-1679592098614-ae83589aa91a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhYnN0cmFjdCUyMHBhdHRlcm58ZW58MHx8fHwxNzU4Njg1MDM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract pattern"
+    },
+    {
+      "id": "appointments-bg",
+      "description": "A calm and organized image of a calendar or a clinic reception.",
+      "imageUrl": "https://images.unsplash.com/photo-1617106400445-2a7a84cec8c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYWxlbmRhciUyMHNjaGVkdWxlfGVufDB8fHx8MTc1ODYwMDQxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "calendar schedule"
+    },
+    {
+      "id": "pharmacies-bg",
+      "description": "A clean and well-lit interior of a modern pharmacy.",
+      "imageUrl": "https://images.unsplash.com/photo-1652295372392-3171ab2c0e01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGhhcm1hY3klMjBpbnRlcmlvcnxlbnwwfHx8fDE3NTg2MTE5MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pharmacy interior"
+    },
+    {
+      "id": "doctor-dashboard-hero",
+      "description": "A professional and modern image of a doctor reviewing medical information on a tablet.",
+      "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkb2N0b3IlMjB0YWJsZXR8ZW58MHx8fHwxNzYwMTI1MzM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "doctor tablet"
+    },
+    {
+      "id": "pharmacy-dashboard-hero",
+      "description": "A clean and professional image of a pharmacy interior.",
+      "imageUrl": "https://images.unsplash.com/photo-1576671081831-4a2b921a2a43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNjA5fDB8MHxwaG90by1yZWxhdGVkfDE4fHx8fHwxNzE4NzM1MTE0fA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "pharmacy store"
+    },
+    {
+      "id": "feat-visual-analyzer",
+      "description": "A person having a skin rash examined by a doctor.",
+      "imageUrl": "https://images.unsplash.com/photo-1621223267104-510c41870679?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbGxlcmd5JTIwcmFzaHxlbnwwfHx8fDE3NjE3NjUwODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "allergy rash"
+    },
+    {
+      "id": "feat-symptom-checker",
+      "description": "A person using a phone to check symptoms.",
+      "imageUrl": "https://images.unsplash.com/photo-1642557581411-1be3a36d4786?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzbWFydHBob25lJTIwaGVhbHRofGVufDB8fHx8MTc1ODc3MDE1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartphone health"
+    },
+    {
+      "id": "feat-video-consult",
+      "description": "A doctor on a laptop screen during a video call.",
+      "imageUrl": "https://images.unsplash.com/photo-1559840644-cf65cc4cd8cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkb2N0b3IlMjB2aWRlb3xlbnwwfHx8fDE3NTg3MzA1NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "doctor video"
+    },
+    {
+      "id": "feat-health-records",
+      "description": "A medical chart or file folder representing health records.",
+      "imageUrl": "https://images.unsplash.com/photo-1584824486509-112e4181ff6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWRpY2FsJTIwcmVjb3JkfGVufDB8fHx8MTc2MDk4Mjk5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "medical record"
+    },
+    {
+      "id": "doctor-schedule-hero",
+      "description": "A focused image of a doctor looking at a calendar on a digital tablet in a modern clinic setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1631217871006-03b145a49887?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkb2N0b3IlMjBjYWxlbmRhcnxlbnwwfHx8fDE3NjA5OTU4ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "doctor calendar"
+    },
+    {
+      "id": "asha-dashboard-hero",
+      "description": "An ASHA worker speaking with a woman in a rural village setting.",
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1661415951633-ce5a6d5c646b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxydXJhbCUyMGhlYWx0aCUyMHdvcmtlcnxlbnwwfHx8fDE3NjA5OTU4ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rural health"
+    }
+  ]
+}
